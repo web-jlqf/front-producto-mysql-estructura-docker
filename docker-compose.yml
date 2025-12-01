@@ -1,0 +1,8 @@
+services:
+  front:
+    build: .
+    container_name: front-productos
+    ports:
+      - "8080:80"
+    environment:
+      API_URL: "http://<IP_DEL_API>:8000"
